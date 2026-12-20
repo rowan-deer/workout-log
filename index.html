@@ -398,7 +398,7 @@ function renderWorkout(){
         h('div',{class:'field'},h('label',{for:'warm',text:'Warm-up'}),area({id:'warm',placeholder:'e.g. 5 min run, mobility'},w?.warmup,v=>editW(ds,x=>{x.warmup=v;})))),
       (w?.items||[]).map((it,i)=>exerciseCard(ds,it,i,drawTop)),
       h('section',{class:'card'},top),
-      h('section',{class:'card'},h('div',{class:'field'},h('label',{for:'wnote',text:'Notes on the whole workout'}),area({id:'wnote',placeholder:'e.g. little sleep, felt strong'},w?.note,v=>editW(ds,x=>{x.note=v;})))),
+      h('section',{class:'card'},h('div',{class:'field'},h('label',{for:'wnote',text:'Notes on the whole workout'}),area({id:'wnote',placeholder:'Notes'},w?.note,v=>editW(ds,x=>{x.note=v;})))),
       w?h('section',{class:'card'},h('details',{},h('summary',{text:'Change date or delete'}),
         h('div',{class:'inline wrapline',style:'margin-top:12px'},move,h('button',{class:'btn',onclick:()=>{
           const t=move.value; if(!validDate(t)||t===ds) return;
@@ -437,7 +437,7 @@ function exerciseCard(ds,it,idx,onChange){
       h('div',{class:'ref wide'},h('div',{class:'t',text:`Last time · ${fmtD(last.date)}`}),h('div',{class:'n sets',text:fmtSets(ex,last.sets)}),last.note?h('div',{class:'t',text:last.note}):null))
       :h('div',{class:'note',text:'First time logging this exercise.'}),
     rows,
-    area({placeholder:'Notes, e.g. felt hard today','aria-label':`Notes on ${ex.name}`},it.note,v=>{it.note=v;markDirty();}));
+    area({placeholder:'Notes','aria-label':`Notes on ${ex.name}`},it.note,v=>{it.note=v;markDirty();}));
 }
 
 /* ---------- HISTORY ---------- */
