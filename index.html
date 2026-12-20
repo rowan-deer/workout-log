@@ -196,7 +196,7 @@ const DEFAULTS={
     ['bulgarian','Bulgarian split squat','single'],['step-ups','Step-ups','single'],['pistol','Pistol squat','single'],
     ['leg-press','Leg press','quads'],['v-squat','V squat','quads'],['squat','Squat','quads','weight',0,1],
     ['hip-thrust-cable','Cable hip thrust','glutemax'],['hip-thrust-barbell','Barbell hip thrust','glutemax'],['hip-thrust-plate','Plate-loaded hip thrust','glutemax'],
-    ['cable-kickback','Cable kickback','glutemed'],['abduction','Abduction machine','glutemed'],
+    ['cable-kickback','Cable kickback','glutemed'],['abduction','Abduction machine','glutemed'],['kickback-machine','Kickback machine','glutemed','weight',0,1],
     ['hanging-raises','Hanging leg raises','core','reps'],['dipbar-raises','Dip-bar leg raises','core','reps'],['crunch','Crunch machine','core'],['trx-pike','TRX pike press','core','reps',0,1]
   ].map(([id,name,cat,rec='weight',assist,hidden])=>({id,name,cat,rec,assist:!!assist,hidden:!!hidden})),
   measures:[{id:'weight',label:'Weight',unit:'kg'},{id:'waist',label:'Waist',unit:'cm'},{id:'hips',label:'Hips',unit:'cm'},{id:'chest',label:'Chest',unit:'cm'}]
