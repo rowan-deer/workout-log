@@ -65,6 +65,9 @@ nav.tabs button[aria-current="page"]{background:var(--accent);color:var(--surfac
 .wrapline{flex-wrap:wrap}
 .grow{flex:1;min-width:0}
 input[type=text],input[type=date],textarea,select{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:100%;min-width:0;font-size:16px}
+/* iPhone Safari gives date boxes a built-in width that overflows the card; this makes them behave like the other boxes */
+input[type=date]{-webkit-appearance:none;appearance:none;display:block;max-width:100%;min-height:42px;text-align:left}
+input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}
 input::placeholder,textarea::placeholder{color:var(--muted);opacity:.65}
 input.bad{border-color:var(--warn)}
 textarea{min-height:0;resize:none;line-height:1.45;overflow:hidden}
